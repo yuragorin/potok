@@ -1,0 +1,27 @@
+﻿<Window x:Class="Wpffirst.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Wpffirst"
+        mc:Ignorable="d"
+        Title="Регистрация нового пользователя" Height="450" Width="800">
+    <Grid>
+        <DockPanel LastChildFill="False">
+            
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Top" Background="AliceBlue"  >
+                <Button Width="150" Height="40" DockPanel.Dock="Top" Margin="10">
+                Главная
+            </Button>
+                <Button Width="150" Height="40" DockPanel.Dock="Top" Margin="10" >Профиль</Button>
+                <Button Width="150" Height="40" DockPanel.Dock="Top"  Margin="10">Настройки</Button>
+                <Button Width="150" Height="40" DockPanel.Dock="Top" Margin="10" >Помощь</Button>
+            </StackPanel>
+            <Label DockPanel.Dock="Bottom" Background="LightGray"> Готово</Label>
+        </DockPanel>
+       
+            <Image Width="200" Height="200" DockPanel.Dock="Left" Margin="10 70 0 0" HorizontalAlignment="Left" VerticalAlignment="Top"></Image>
+       
+        
+    </Grid>
+</Window>
