@@ -1,0 +1,2 @@
+﻿  potoki.cpp
+C:\gorin\potoki\potoki\potoki.cpp(103,1): error C4700: использована неинициализированная локальная переменная "hThread2"
